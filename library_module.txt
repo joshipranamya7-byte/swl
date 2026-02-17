@@ -13,3 +13,6 @@ Database Schema:
 Error Handling:
 - Check book availability
 - Validate member ID
+Search Optimization:
+- Use indexing for faster book search
+- Optimize database queries
