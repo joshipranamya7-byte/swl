@@ -13,3 +13,7 @@ Database Schema:
 Error Handling:
 - Check book availability
 - Validate member ID
+Fine Calculation Logic:
+- ₹5 per day after due date
+- Maximum fine ₹500
+- Grace period: 2 days
