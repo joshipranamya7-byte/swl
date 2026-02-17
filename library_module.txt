@@ -1,6 +1,15 @@
+
 Library Management System Module
 
 Initial Design:
 1. Book entry module
 2. Member registration
 3. Issue and return system
+Database Schema:
+- Books Table
+- Members Table
+- Transactions Table
+
+Error Handling:
+- Check book availability
+- Validate member ID
